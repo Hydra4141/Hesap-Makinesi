@@ -1,8 +1,7 @@
-# Basit Hesap Makinesi
 
-sayi1 = float(input("Birinci sayıyı gir: "))
-sayi2 = float(input("İkinci sayıyı gir: "))
-islem = input("İşlem seç (+, -, *, /): ")
+sayi1 = float(input("Birinci sayıyı girin: "))
+sayi2 = float(input("İkinci sayıyı girin: "))
+islem = input("İşlem operatörünü girin (+, -, *, /): ")
 
 if islem == "+":
     sonuc = sayi1 + sayi2
@@ -15,9 +14,9 @@ elif islem == "*":
     print("Sonuç:", sonuc)
 elif islem == "/":
     if sayi2 == 0:
-        print("Hata: Sıfıra bölme yapılamaz!")
+        print("Hata: Bir sayı sıfıra bölünemez!")
     else:
         sonuc = sayi1 / sayi2
         print("Sonuç:", sonuc)
 else:
-    print("Geçersiz işlem!")
+    print("Geçersiz operatör!")
